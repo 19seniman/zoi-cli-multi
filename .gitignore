@@ -1,0 +1,10 @@
+node_modules/
+accounts.json
+state/
+logs/
+.env
+.zoi-pending.json
+*.log
+
+# zoi.js tidak ikut repo ini — ambil dari repo zoi-cli
+zoi.js

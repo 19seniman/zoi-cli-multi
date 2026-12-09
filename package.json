@@ -1,0 +1,23 @@
+{
+  "name": "zoi-cli-multi",
+  "version": "1.0.0",
+  "description": "zoi.network multi-account wrapper — satu file env per akun, stagger, proxy opsional",
+  "type": "module",
+  "bin": {
+    "zoi-multi": "./zoi-multi.js"
+  },
+  "scripts": {
+    "start": "node zoi-multi.js",
+    "list": "node zoi-multi.js list",
+    "status": "node zoi-multi.js status"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "author": "19Seniman",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/19seniman/zoi-cli-multi.git"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "accounts": [
+    {
+      "name": "utama",
+      "email": "you@mail.com",
+      "password": "secret",
+      "note": "akun pertama"
+    },
+    {
+      "name": "kedua",
+      "email": "kedua@mail.com",
+      "password": "secret2",
+      "proxy": "http://user:pass@127.0.0.1:8080",
+      "note": "lewat proxy, butuh npm i undici"
+    }
+  ]
+}
